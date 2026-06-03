@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "Thunderislive777",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
-    "version": "1.20.1",
+    "ip": "THUNDER_xxx7.aternos.me:",
+    "port": 56910,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
